@@ -2787,14 +2787,14 @@ python-dotenv = ">=1.2.4"
 
 [[package]]
 name = "pytest-postgresql"
-version = "9.1.1"
+version = "10.0.0"
 description = "Postgresql fixtures and fixture factories for Pytest."
 optional = false
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["test"]
 files = [
-    {file = "pytest_postgresql-9.1.1-py3-none-any.whl", hash = "sha256:fcd6e100d9d5550c3192c8386afa6632c2963ca808b0617d47ed16dd037a224c"},
-    {file = "pytest_postgresql-9.1.1.tar.gz", hash = "sha256:9a4673870bde284ed200a7efb496ad7a90024348231f0d5be0d72946423a220f"},
+    {file = "pytest_postgresql-10.0.0-py3-none-any.whl", hash = "sha256:447c81c7d389ba0f6209cecba37e5ee2ff14127058ed491a3c831f6744d7fe94"},
+    {file = "pytest_postgresql-10.0.0.tar.gz", hash = "sha256:fff4ccd1edd8131ae528fc6236eb11c3502678a2870624fb0ea304e6268dee8d"},
 ]
 
 [package.dependencies]
@@ -2802,7 +2802,7 @@ mirakuru = ">=2.6.0"
 packaging = "*"
 port-for = ">=0.7.3"
 psycopg = ">=3.0.0"
-pytest = ">=8.2"
+pytest = ">=8.4"
 
 [package.extras]
 async = ["aiofiles (>=23.0)", "pytest-asyncio (>=1.4)"]
@@ -4337,4 +4337,4 @@ test = ["pytest", "pytest-cov"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13,<3.14"
-content-hash = "f1aad6f689e337cb1548ac0a62f3d68c70b0d9da5e7e9c57eddb2abd1c59dc6c"
+content-hash = "12695387b6ca9257fc99b78760f4a60416a1d4cff1885cfb979308129cef68be"
