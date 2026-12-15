@@ -1,3 +1,4 @@
+import lxml.etree
 import pytest
 
 from enrichment.replacer.make_replacements import (
@@ -46,3 +47,27 @@ class TestRemoveOldEnrichmentReferences:
             <ref></ref>
             </xml>""",
         )
+
+
+class TestRemoveOldEnrichmentReferencesPreservesWhitespace:
+    NAMESPACES = "xmlns='http://docs.oasis-open.org/legaldocml/ns/akn/3.0' xmlns:uk=\"https://caselaw.nationalarchives.gov.uk/akn\""
+
+    @pytest.mark.parametrize(
+        "fragment",
+        [
+            "<p>foo<span> </span>bar</p>",
+            "<p>foo<span> x</span>bar</p>",
+            "<p>foo<span>x </span>bar</p>",
+            "<p><span>a</span><span> </span><span>b</span></p>",
+            '<p>a <ref uk:origin="TNA">b</ref> <span> </span>c</p>',
+        ],
+    )
+    def test_whitespace_around_and_inside_spans_is_preserved(self, fragment):
+        document = f"<doc {self.NAMESPACES}>{fragment}</doc>"
+
+        output = _remove_old_enrichment_references(document)
+
+        def text_of(xml: str) -> str:
+            return "".join(lxml.etree.fromstring(xml.encode("utf-8")).itertext())
+
+        assert text_of(output) == text_of(document)
