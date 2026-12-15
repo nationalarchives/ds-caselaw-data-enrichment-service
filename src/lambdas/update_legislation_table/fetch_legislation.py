@@ -1,4 +1,4 @@
-import datetime
+import datetime as dt
 import logging
 import re
 from io import BytesIO
@@ -23,8 +23,8 @@ def fetch_legislation(sparql_username: str, sparql_password: str, days: int | No
     Fetch new legislation from legislation.gov.uk since the start day, if given,
     otherwise all legislation
     """
-    today = datetime.datetime.now(tz=datetime.UTC).date()
-    start_date = today - datetime.timedelta(days) if days else None
+    today = dt.datetime.now(tz=dt.UTC).date()
+    start_date = today - dt.timedelta(days) if days else None
 
     log_string = f"Retrieving all legislation from {LEGISLATION_API_URL}"
     log_string += f" since {start_date}" if start_date else ""
