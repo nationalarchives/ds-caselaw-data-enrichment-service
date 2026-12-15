@@ -137,9 +137,11 @@ jobs:
 
       - name: Run TFLint
         id: run_tflint
+        env:
+          TFLINT_LOG: warn
         run: |
           tflint --init
-          tflint -f compact --loglevel warn
+          tflint -f compact
 
   terraform_validate:
     runs-on: ubuntu-latest
