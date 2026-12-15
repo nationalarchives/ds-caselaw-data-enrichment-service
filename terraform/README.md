@@ -2,7 +2,7 @@
 ## Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >=1.4 |
 | <a name="requirement_aws"></a> [aws](#requirement\_aws) | < 7.0.0 |
 | <a name="requirement_random"></a> [random](#requirement\_random) | >= 3.5.1, <= 4.0 |
@@ -14,7 +14,7 @@ No providers.
 ## Modules
 
 | Name | Source | Version |
-|------|--------|---------|
+| ---- | ------ | ------- |
 | <a name="module_data"></a> [data](#module\_data) | ./modules/data | n/a |
 | <a name="module_github_oidc"></a> [github\_oidc](#module\_github\_oidc) | ./modules/github_oidc | n/a |
 | <a name="module_jump_host"></a> [jump\_host](#module\_jump\_host) | ./modules/jump_host | n/a |
@@ -28,7 +28,7 @@ No resources.
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_api_endpoint"></a> [api\_endpoint](#input\_api\_endpoint) | Base API endpoint used by enrichment lambda | `string` | n/a | yes |
 | <a name="input_api_password"></a> [api\_password](#input\_api\_password) | API password to store in AWS Secrets Manager | `string` | n/a | yes |
 | <a name="input_api_username"></a> [api\_username](#input\_api\_username) | API username to store in AWS Secrets Manager | `string` | n/a | yes |
