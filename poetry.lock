@@ -2760,14 +2760,14 @@ testing = ["process-tests", "pytest-xdist", "virtualenv"]
 
 [[package]]
 name = "pytest-env"
-version = "1.9.0"
+version = "1.9.1"
 description = "Set environment variables for pytest sessions."
 optional = false
 python-versions = ">=3.11"
 groups = ["test"]
 files = [
-    {file = "pytest_env-1.9.0-py3-none-any.whl", hash = "sha256:f2796e8ec046074b90d97114246f511a3b70bd1611685f7d08d657eaa14b4669"},
-    {file = "pytest_env-1.9.0.tar.gz", hash = "sha256:bac832a14b567ea025be79bd982c64785156b2475a5e416b7f6f561576a6d2e7"},
+    {file = "pytest_env-1.9.1-py3-none-any.whl", hash = "sha256:18acc1c3d810f23964b29d64473bebb52d580dd547e449bc683763e3594ac7cd"},
+    {file = "pytest_env-1.9.1.tar.gz", hash = "sha256:6ea9cd583a17a9faf4f2f58ae7197186fe696adf23ae8f772cde0de9f8bd2da3"},
 ]
 
 [package.dependencies]
@@ -4326,4 +4326,4 @@ test = ["pytest", "pytest-cov"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13,<3.14"
-content-hash = "e157450b3c86a71c2aae303a667bd5845b7293fb9b57d6c36817308ebec8978f"
+content-hash = "1c796ae1fc8dee3b453b9db614cc7a20cec87a8053ad7f5aef25b4faf1e0a6ac"
