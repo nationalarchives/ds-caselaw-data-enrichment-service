@@ -1011,14 +1011,14 @@ websockets = ["websocket-client (>=1.3.0)"]
 
 [[package]]
 name = "ds-caselaw-marklogic-api-client"
-version = "52.1.0"
+version = "52.1.1"
 description = "An API client for interacting with the underlying data in Find Caselaw."
 optional = false
 python-versions = "<4.0.0,>=3.12.0"
 groups = ["test"]
 files = [
-    {file = "ds_caselaw_marklogic_api_client-52.1.0-py3-none-any.whl", hash = "sha256:6e69b0f003d89fb2889fe940f2048ffa74e30b4c77ac69178c50d9b915f8e9a0"},
-    {file = "ds_caselaw_marklogic_api_client-52.1.0.tar.gz", hash = "sha256:e289ac80a59311bf19fc2341a60c79fb3d09b36033fc9cac598cc4b72da3e3ad"},
+    {file = "ds_caselaw_marklogic_api_client-52.1.1-py3-none-any.whl", hash = "sha256:9c766090989bbf70fd2d00e73b1b7de446be30572171c0030864173642cca513"},
+    {file = "ds_caselaw_marklogic_api_client-52.1.1.tar.gz", hash = "sha256:16515e5909748c343afa0e8d7423aa442ae52ec3f926d7ad65dbad2fa9ca9f37"},
 ]
 
 [package.dependencies]
@@ -4326,4 +4326,4 @@ test = ["pytest", "pytest-cov"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13,<3.14"
-content-hash = "20039a4182ebc981ee822cf6116da51f74be719ddb26fef3b6a20fded2c01c91"
+content-hash = "51e26aa3c04a278ee90b72415f27d504a7e51e2b86a2bbf9e77160deda4dbeff"
