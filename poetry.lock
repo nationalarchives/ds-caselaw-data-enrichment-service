@@ -257,18 +257,18 @@ files = [
 
 [[package]]
 name = "boto3"
-version = "1.45.7"
+version = "1.45.8"
 description = "The AWS SDK for Python (Boto3)"
 optional = false
 python-versions = ">=3.10"
 groups = ["main", "test"]
 files = [
-    {file = "boto3-1.45.7-py3-none-any.whl", hash = "sha256:b9d0a13ee218f57a56d29d179af3d1f32b44ee60780cab62594648bb99a881eb"},
-    {file = "boto3-1.45.7.tar.gz", hash = "sha256:dca529420c690925ab33b4ff2e1e73902800ffd2dc97a2306f9c00685d14b2cd"},
+    {file = "boto3-1.45.8-py3-none-any.whl", hash = "sha256:a431015e3ceb770c82c8742c43ab0371045576f36931ed9701698602d20dd974"},
+    {file = "boto3-1.45.8.tar.gz", hash = "sha256:0e86307c47e7306b8625554d3c611e5a13024864c7bca670dd25211f20977b22"},
 ]
 
 [package.dependencies]
-botocore = ">=1.45.7,<1.46.0"
+botocore = ">=1.45.8,<1.46.0"
 jmespath = ">=0.7.1,<2.0.0"
 s3transfer = ">=0.19.0,<0.20.0"
 
@@ -277,14 +277,14 @@ crt = ["botocore[crt] (>=1.21.0,<2.0a0)"]
 
 [[package]]
 name = "botocore"
-version = "1.45.7"
+version = "1.45.8"
 description = "Low-level, data-driven core of boto 3."
 optional = false
 python-versions = ">=3.10"
 groups = ["main", "test"]
 files = [
-    {file = "botocore-1.45.7-py3-none-any.whl", hash = "sha256:dd1e5b2b43fa5025d6e6ad326cec4abe18b5513e34716a41ae540597afaf6d75"},
-    {file = "botocore-1.45.7.tar.gz", hash = "sha256:792a8b1e0bb8b8468be4f75520410ab484f39d17a735eff4ea3a1c84388da3e6"},
+    {file = "botocore-1.45.8-py3-none-any.whl", hash = "sha256:5f17347946d1d13293c2ffba1b8c3ea614adf7a1e55f15190db1325527f05464"},
+    {file = "botocore-1.45.8.tar.gz", hash = "sha256:af24fc2f48b7219ebf327d277c0f1be9bced28151f8a3635e98a5c3c8f4f48b6"},
 ]
 
 [package.dependencies]
@@ -4315,4 +4315,4 @@ test = ["pytest", "pytest-cov"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13,<3.14"
-content-hash = "babaa0e641740585d6374ad7b2a6230723f5bfe6dc8413f5304ea6bc6dd1f634"
+content-hash = "4917a6fa33f69420d8a5821071e7a5de6d8df8229f34b9d2a41aa514f78b4991"
